@@ -1,0 +1,32 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Virtual Environments & Packages
+.venv/
+venv/
+env/
+node_modules/
+
+# Python Caches & Build Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs & Local Databases
+*.log
+logs/
+data/
+*.db
+*.sqlite
+*.sqlite3
